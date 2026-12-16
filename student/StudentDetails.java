@@ -16,8 +16,12 @@ class Student{
 }
 
 public class StudentDetails{
-    ArrayList<Student> students = new ArrayList<>(); // Contaains id, name, marks
+    ArrayList<Student> students = new ArrayList<>(); // Contains id, name, marks
     
+    // Tool that tells number of students in the college.
+    public void numberOfStudents(){
+        System.out.println("Number of students are: " + students.size());
+    }
     public void addStudent(int id, String name, int marks){
         students.add(new Student(id, name, marks));
     }
@@ -102,6 +106,7 @@ public class StudentDetails{
             }
             if(s.marks == highestMark){
                 IO.println(s.name + " got the highest marks " + s.marks);
+                IO.println();
             }
         }
     }
@@ -151,7 +156,5 @@ public class StudentDetails{
 
         IO.println("Pass Percentage is: " + pass_percent);
         IO.println("Fail Percentage is: " + fail_percent);
-
-
     }
 }
