@@ -33,6 +33,8 @@ public class Main{
         a.addStudent(107, "James", 100.00);
         a.addStudent(560, "Kamala", 100);
         IO.println("Student Management: ");
+
+
         try{
             while(true){
             IO.println();
@@ -45,7 +47,8 @@ public class Main{
             IO.println("6. Get the Average Marks");
             IO.println("7. Get Statistics");
             IO.println("8. Attendance");
-            IO.println("9. Exit");
+            IO.println("9. Number of students");
+            IO.println("10. Exit");
             IO.println();
             Scanner sc = new Scanner(System.in);
             int user_in = sc.nextInt();
@@ -133,11 +136,18 @@ public class Main{
                                 a.updateAttendanceByID(sId, newAttendance);
                                 break;
                             case 7:
-                                IO.println("Exited From Attendance Module");
+                                IO.println("Exited From Student Management System");
                                 return;
                         } 
                     }
+
                 case 9:
+                    System.out.println("---------------------");
+                    s.numberOfStudents();
+                    System.out.println("---------------------");
+                    break;
+            
+                case 10:
                     System.out.println("Exited Successfully !");
                     sc.close();
                     return;
