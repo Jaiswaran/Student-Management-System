@@ -93,6 +93,9 @@ public class Main{
                     s.statistics();
                     break;
                 case 8:
+                    s.passOrfail();
+                    break;
+                case 9:
                     while(true){
                         IO.println("Selct Options: ");
                         IO.println("1. Add Students");
@@ -137,17 +140,18 @@ public class Main{
                                 break;
                             case 7:
                                 IO.println("Exited From Student Management System");
+                                sc.close();
                                 return;
                         } 
                     }
 
-                case 9:
+                case 10:
                     System.out.println("---------------------");
                     s.numberOfStudents();
                     System.out.println("---------------------");
                     break;
             
-                case 10:
+                case 11:
                     System.out.println("Exited Successfully !");
                     sc.close();
                     return;

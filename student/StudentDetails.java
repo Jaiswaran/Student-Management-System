@@ -121,7 +121,7 @@ public class StudentDetails{
         int avg = sum / count;
         System.out.println("Class Average is: " + avg);
     }
-    // Used to compute the Mean, Variance, Standard Deviation, Pass Percentage.
+    // Used to compute the Mean, Variance, Standard Deviation.
     public void statistics(){
         double total = students.size();
         double sum = 0;
@@ -142,6 +142,9 @@ public class StudentDetails{
         System.out.printf("Mean: %.5f\n", avg);
         System.out.printf("Standard Deviation: %.5f\n", sd_deviation);
 
+        
+    }
+    public void passOrfail(){
         double no_of_students = students.size();
         double pass_marks = 40; // 40 marks is the pass mark.
         double passed = 0; // Number of students passed the exam.
